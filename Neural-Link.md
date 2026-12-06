@@ -1,7 +1,3 @@
-# Neural Link
-
-> The mod is in development: numbers and recipes may still change.
-
 * **Neurosynchronizer** — a neural headset worn instead of a helmet; can be combined with a leather cap and dyed.
 * **Quantum Neural Helmet** — the IC2 Quantum Helmet crafted with a neural link in a crafting table. It keeps its charge and all its quantum properties.
 

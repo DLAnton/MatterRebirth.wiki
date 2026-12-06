@@ -1,5 +1,3 @@
-# Configuration
-
 *Mods → Matter Rebirth → Config* in the main menu, or `config/matterrebirth.cfg`.
 
 ## Balance

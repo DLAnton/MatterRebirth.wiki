@@ -1,6 +1,5 @@
-# Clone Replicator
-
-> The mod is in development: numbers and recipes may still change. The numbers below are the defaults; they can be changed in the [[Configuration]].
+The **Clone Replicator** grows a clone of you from UU-Matter, layer by layer: nerves and brain, blood vessels and heart,
+organs, bones, muscle and skin. The numbers below are the defaults; they can be changed in the [[Configuration]].
 
 ![Growth stages](https://raw.githubusercontent.com/DLAnton/MatterRebirth/main/docs/images/growth_stages.png)
 

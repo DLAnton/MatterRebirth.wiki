@@ -1,5 +1,3 @@
-# Compatibility
-
 * Minecraft 1.12.2, Forge
 * IndustrialCraft 2 Experimental 2.8.222-ex112 or newer
 * MixinBooter (Cleanroom already has it)

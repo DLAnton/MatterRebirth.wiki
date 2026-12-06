@@ -1,5 +1,3 @@
-# Advancements
-
 A tab of its own in the advancements window: one chain in the order you play. No rewards.
 
 ![Advancements](https://raw.githubusercontent.com/DLAnton/MatterRebirth/main/docs/images/wiki/advancements_en.png)

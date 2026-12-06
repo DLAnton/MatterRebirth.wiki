@@ -1,6 +1,4 @@
-# Death and rebirth
-
-> The mod is in development: numbers and recipes may still change. The numbers below are the defaults; they can be changed in the [[Configuration]].
+With a neural link and a ready clone, death is not the end: your mind wakes up in the clone. The numbers below are the defaults; they can be changed in the [[Configuration]].
 
 When you die wearing a Neurosynchronizer or a Quantum Neural Helmet and have a ready clone of your blood:
 
