@@ -16,6 +16,7 @@ Not affiliated with or endorsed by the IC2 team.
 * [[Advancements]]: a tab of its own, 12 advancements
 * [[Configuration]]: every config option
 * [[Compatibility]]: required and optional mods
+* [[Replicator engineering|Replicator-Engineering]]: how the machine works inside, with drawings and calculations
 
 [Русская версия](Главная)
 

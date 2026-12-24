@@ -6,6 +6,9 @@
 * [[Advancements]]
 * [[Configuration]]
 * [[Compatibility]]
+* [[Replicator engineering|Replicator-Engineering]]
+  * [[Emitter]]
+  * [[Emitter development history|Emitter-Development-History]]
 
 **Русский**
 * [[Главная]]
@@ -15,3 +18,6 @@
 * [[Достижения]]
 * [[Настройки]]
 * [[Совместимость]]
+* [[Инженерия репликатора|Инженерия-репликатора]]
+  * [[Излучатель]]
+  * [[История разработки излучателя|История-разработки-излучателя]]
